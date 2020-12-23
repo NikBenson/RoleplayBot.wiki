@@ -40,3 +40,14 @@ The **lightLevel** will rotate similar to the season. Its **name** can be querie
 **temperatures** and **weathers** are both arrays from combinations of **name** and **probability**. The names can be queried and are choosen every gtu.
 
 ## Repeated messages
+These files have to be located in a folder called RepeatedMessages, which has to be in your config root location.
+You have to create a file for every message. The filename is not relevant.
+
+The files JSON needs 5 values:
+1. **channel**: The channels id. If developer mode is enabled in your discord settings you can copy the id by right clicking on the channel.
+2. **startAt**: The starting time of the first message in _yyyy-MM-dd HH:mm:ss_ format.
+3. **timeDelta**: The time between every message in milliseconds.
+4. **message**: The message you wish to send. put _%s_ in place for everything you want to replace with the result of a command.
+5. **values**: Are an array of commands which will replace all %s from the message. You need one command for every %s.
+
+### Commands
