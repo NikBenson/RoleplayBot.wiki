@@ -51,3 +51,10 @@ The files JSON needs 5 values:
 5. **values**: Are an array of commands which will replace all %s from the message. You need one command for every %s.
 
 ### Commands
+* **date now**: Queries the current date. You can optionally specify a format by appending it in _""_. The default format is _yyyy-MM-dd_.
+* **ingame**: Queries in game data.
+  * **day** and **time**: Similar to date now.
+  * **season**: Queries the current season.
+  * **temperature**: Queries the current temperature.
+  * **weather**: Queries the current weather.
+  * **lightLevel**: Queries the current light level.
