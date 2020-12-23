@@ -1,5 +1,15 @@
 # Here you will learn how to configure your Bot.
 
+## JSON
+Json only contains 2 elements:
+* Objects, which are key- value pairs and are notated in _{}_
+* Arrays, which are listings and are notated in _[]_
+
+All keys are written in _""_ and are separated from their values by _:_.
+All values in arrays are separated by _,_.
+
+Values can be Objects, Arrays, Strings in _""_ and numbers.
+
 ## Values
 
 ### botinfo.json
@@ -28,3 +38,5 @@ Seasons will rotate from the first in the array to the last and start over with 
 The **name** can be queried by commands.
 The **lightLevel** will rotate similar to the season. Its **name** can be queried and its **duration** works like the length of the seasons.
 **temperatures** and **weathers** are both arrays from combinations of **name** and **probability**. The names can be queried and are choosen every gtu.
+
+## Repeated messages
