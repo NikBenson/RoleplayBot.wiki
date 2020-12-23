@@ -21,4 +21,10 @@ If it is not specified it will be the date when you started the bot.
 
 **dayLength** is the length of a single in game day in hours. The default value is 24.
 
-**refreshDelay** is the time after which a game time unit passes in hours. The below values will be generated new or pas every time this duration ends.
+**refreshDelay** is the time after which a **game time unit(gtu)** passes in hours. The below values will be generated new or pas every time this duration ends.
+
+#### Seasons
+Seasons will rotate from the first in the array to the last and start over with the first one. A season will last its **length** in gtu.
+The **name** can be queried by commands.
+The **lightLevel** will rotate similar to the season. Its **name** can be queried and its **duration** works like the length of the seasons.
+**temperatures** and **weathers** are both arrays from combinations of **name** and **probability**. The names can be queried and are choosen every gtu.
