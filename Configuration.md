@@ -16,4 +16,9 @@ Optionally you can set the displayed action for the bot by providing a value for
 ### gameconfig.json
 This file is necessary to run the bot.
 
-**startedAt** is the 
+**startedAt** is the date when the project started in the format _yyyy-MM-dd HH:mm:ss_.
+If it is not specified it will be the date when you started the bot.
+
+**dayLength** is the length of a single in game day in hours. The default value is 24.
+
+**refreshDelay** is the time after which a game time unit passes in hours. The below values will be generated new or pas every time this duration ends.
