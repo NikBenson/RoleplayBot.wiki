@@ -48,9 +48,10 @@ The files JSON needs 5 values:
 2. **startAt**: The starting time of the first message in _yyyy-MM-dd HH:mm:ss_ format.
 3. **timeDelta**: The time between every message in milliseconds.
 4. **message**: The message you wish to send. put _%s_ in place for everything you want to replace with the result of a command.
-5. **values**: Are an array of commands which will replace all %s from the message. You need one command for every %s.
+5. **values**: Are an array of (commands without context)[https://github.com/NikBenson/RoleplayBot/wiki/Configuration/_edit#no-context] which will replace all %s from the message. You need one command for every %s.
 
 ### Commands
+#### No context
 * **date now**: Queries the current date. You can optionally specify a format by appending it in _""_. The default format is _yyyy-MM-dd_.
 * **ingame**: Queries in game data.
   * **day** and **time**: Similar to date now.
@@ -58,3 +59,5 @@ The files JSON needs 5 values:
   * **temperature**: Queries the current temperature.
   * **weather**: Queries the current weather.
   * **lightLevel**: Queries the current light level.
+#### Player context
+* **player name**: Queries the name of the contexts player.
