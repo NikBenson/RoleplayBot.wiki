@@ -41,7 +41,9 @@ The **lightLevel** will rotate similar to the season. Its **name** can be querie
 
 ### welcomemessage.json
 This file is optional.
+
 **message** is the message to be send.
+
 **values** is an array of player context commands, which will replace _%s_ in the message.
 
 ## Repeated messages
