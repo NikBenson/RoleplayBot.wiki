@@ -39,6 +39,11 @@ The **name** can be queried by commands.
 The **lightLevel** will rotate similar to the season. Its **name** can be queried and its **duration** works like the length of the seasons.
 **temperatures** and **weathers** are both arrays from combinations of **name** and **probability**. The names can be queried and are choosen every gtu.
 
+### welcomemessage.json
+This file is optional.
+**message** is the message to be send.
+**values** is an array of player context commands, which will replace _%s_ in the message.
+
 ## Repeated messages
 These files have to be located in a folder called RepeatedMessages, which has to be in your config root location.
 You have to create a file for every message. The filename is not relevant.
@@ -50,8 +55,8 @@ The files JSON needs 5 values:
 4. **message**: The message you wish to send. put _%s_ in place for everything you want to replace with the result of a command.
 5. **values**: Are an array of (commands without context)[https://github.com/NikBenson/RoleplayBot/wiki/Configuration/_edit#no-context] which will replace all %s from the message. You need one command for every %s.
 
-### Commands
-#### No context
+## Commands
+### No context
 * **date now**: Queries the current date. You can optionally specify a format by appending it in _""_. The default format is _yyyy-MM-dd_.
 * **ingame**: Queries in game data.
   * **day** and **time**: Similar to date now.
@@ -59,5 +64,5 @@ The files JSON needs 5 values:
   * **temperature**: Queries the current temperature.
   * **weather**: Queries the current weather.
   * **lightLevel**: Queries the current light level.
-#### Player context
+### Player context
 * **player name**: Queries the name of the contexts player.
