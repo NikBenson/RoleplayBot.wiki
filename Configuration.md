@@ -27,7 +27,7 @@ Optionally you can set the displayed action for the bot by providing a value for
 This file is necessary to run the bot.
 
 **startedAt** is the date when the project started in the format _yyyy-MM-dd HH:mm:ss_.
-If it is not specified it will be the date when you started the bot.
+If it is not specified it will be the date when you started the bot. please make sure to use **UTC**.
 
 **dayLength** is the length of a single in game day in hours. The default value is 24.
 
