@@ -1,6 +1,6 @@
 # Which commands can you run and how?
 
-You can also run all (general context commands)[].
+You can also run all [general context commands](https://github.com/NikBenson/RoleplayBot/wiki/Configuration#no-context).
 
 ## Command prefix
 The command prefix of our choice is the _!_. Please start every command with _!_.
