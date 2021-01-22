@@ -10,4 +10,4 @@
         *   [Character module](https://github.com/NikBenson/RoleplayBot-modules-Player)
         *   [Manual module](https://github.com/NikBenson/RoleplayBot-modules-Manual)
     *   Create modules
-        *   Guide following soon.
+        *   [How to create modules](https://github.com/NikBenson/RoleplayBot/wiki/How-to-create-modules)
