@@ -1,5 +1,5 @@
 *   User Guides
-    *   [Set up your own ROR Bot Wiki](https://github.com/NikBenson/RoleplayBot/wiki/Set-up-your-own-ROR-Bot)
+    *   [Set up your own ROR Bot](https://github.com/NikBenson/RoleplayBot/wiki/Set-up-your-own-ROR-Bot)
     *   [How to manage modules](https://github.com/NikBenson/RoleplayBot/wiki/How-to-manage-modules)
 *   Modules
     *   Official modules
