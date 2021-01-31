@@ -1,0 +1,1 @@
+For information about our standards please refer to our [code of conduct](https://github.com/NikBenson/RoleplayBot/blob/a4491dccfea122537753c20bc3acffe6c2c2b6cd/CODE_OF_CONDUCT.md).
