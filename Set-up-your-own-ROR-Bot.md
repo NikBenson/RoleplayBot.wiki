@@ -9,4 +9,4 @@ This guide will walk you through setting up a discord bot with this module manag
     All you have to do is click on the link after replacing **<Bot_Client_ID>** witch you will find in the general information panel.
 
 2.  The second step is to set up our software on your server.  
-    All you need is the 
+    All you need is to wait for me to finish this fucking wiki.
