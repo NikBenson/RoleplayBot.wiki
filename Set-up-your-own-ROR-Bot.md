@@ -19,6 +19,7 @@ This guide will walk you through setting up a discord bot with this module manag
     +-guilds  
     +--<GUILD_ID>  
     +---modules.json  
+    
 
 4.  At last you have to start the Bot.  
     Just run `java -jar /path/to/RoleplayBot.jar /path/to/configuration/directory/`. Now you are ready to go.
