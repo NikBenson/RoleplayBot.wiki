@@ -12,14 +12,23 @@ This guide will walk you through setting up a discord bot with this module manag
     All you need is to download the [RoleplayBot.jar](https://github.com/NikBenson/RoleplayBot/raw/main/build/RoleplayBot.jar) and place it on your server.
 
 3.  Now you have to create a basic configuration for ROR Bot.  
-    The minimal file structure is:  
+    The minimal file structure is:
+
     +-botinfo.json  
     +-modules  
-    +--<EXAMPLE_MODULE>  
+    +--EXAMPLE_MODULE.jar  
     +-guilds  
-    +--<GUILD_ID>  
+    +--GUILD_ID  
     +---modules.json  
     
+    The important file is botinfo.json. In this file you will set the global settings for your Bot. It should look something like this:
+    ```js
+    {
+        "token": "<YOUR_BOT_TOKEN>",
+        "prefix": "<YOUR_COMMAND_PREFIX>"
+    }
+    ```
+    Please replace <YOUR_COMMAND_PREFIX> with the command prefix you want and <YOUR_BOT_TOKEN> with the bot token from the Bot panel at the [Discord Developer Portal](https://discord.com/developers/applications).
 
 4.  At last you have to start the Bot.  
     Just run `java -jar /path/to/RoleplayBot.jar /path/to/configuration/directory/`. Now you are ready to go.
